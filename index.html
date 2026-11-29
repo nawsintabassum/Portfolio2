@@ -1,0 +1,1501 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nawsin Tabassum | Software Engineering Student</title>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+    <div id="scroll-progress"></div>
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="#home" class="nav-logo">
+                <span class="logo-text">Nawsin</span> Tabassum
+            </a>
+
+            <ul class="nav-menu">
+
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#certificates" class="nav-link">Certificates</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#education" class="nav-link">Education</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+
+            </ul>
+            <div class="nav-actions">
+
+                <button
+                    id="theme-toggle"
+                    class="theme-toggle-btn"
+                    aria-label="Toggle dark/light mode">
+
+                    <i class="fa-solid fa-moon" id="theme-icon"></i>
+
+                </button>
+
+
+                <div class="hamburger">
+
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+
+        </nav>
+
+    </header>
+
+  <main>
+
+        <section id="home" class="hero">
+
+            <div class="container hero-container">
+
+                <div class="hero-content">
+
+                    <span class="badge">
+                        Welcome to my portfolio
+                    </span>
+
+
+                    <h1>
+                        Hi, I'm
+                        <span class="highlight">
+                            Nawsin Tabassum
+                        </span>
+                    </h1>
+
+
+                    <h2 class="typing-text">
+
+                        I am a
+                        <span id="typed-text"></span>
+
+                        <span class="cursor">
+                            &nbsp;
+                        </span>
+
+                    </h2>
+
+
+                    <p class="hero-location">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Ashulia, Dhaka, Bangladesh
+
+                    </p>
+
+                    <p class="hero-description">
+                Passionate Software Engineering student focused on 
+                building modern, responsive, and user-centered web applications. 
+                 I enjoy transforming ideas into clean, functional digital experiences while
+                  continuously developing my expertise in web development, 
+                 software engineering, and problem-solving.
+
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#contact"
+                            class="btn btn-primary">
+
+                            Hire Me
+
+                        </a>
+
+
+                        <a href="#projects"
+                            class="btn btn-outline">
+
+                            View Projects
+
+                        </a>
+
+
+                        <a href="./image/Resume_Nawsin_Tabassum.pdf"
+                            download
+                            class="btn btn-secondary">
+
+                            <i class="fa-solid fa-download"></i>
+
+                            Download Resume
+
+                        </a>
+
+                    </div>
+
+
+                    <div class="social-links">
+
+                        <a
+                            href="https://www.linkedin.com/in/nawsin-tabassum"
+                            target="_blank"
+                            aria-label="LinkedIn">
+
+                            <i class="fa-brands fa-linkedin-in"></i>
+
+                        </a>
+
+
+                        <a
+                            href="https://github.com/nawsintabassum"
+                            target="_blank"
+                            aria-label="GitHub">
+
+                            <i class="fa-brands fa-github"></i>
+
+                        </a>
+
+
+                        <a
+                            href="mailto:nawsin2006@gmail.com"
+                            aria-label="Email">
+
+                            <i class="fa-solid fa-envelope"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="hero-image">
+
+                    <div class="profile-img-container">
+
+                        <img
+                            src="./image/nawsin.png"
+                            alt="Nawsin Tabassum Profile Photo"
+                            class="profile-img"
+                            onerror="this.onerror=null; this.src='nawsin.png';">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="about" class="about section-padding">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <h2>
+                        About <span>Me</span>
+                    </h2>
+
+                    <p>
+                        Get to know me better
+                    </p>
+
+                </div>
+
+
+                <div class="about-grid">
+
+
+                    <div class="about-text scroll-reveal">
+
+                        <h3>
+                            Personal Introduction
+                        </h3>
+
+                        <p>
+
+                            I am a Software Engineering student at Daffodil International University with a strong interest in Web Development,
+                             Software Engineering, and emerging technologies. 
+                             I am passionate about transforming ideas into intuitive, scalable,
+                              and high-quality digital solutions. Through academic projects and hands-on development,
+                               I continuously refine my technical expertise, problem-solving abilities, 
+                               and understanding of modern software development practices.
+
+                        </p>
+
+
+                        <h3>
+                            Career Goal
+                        </h3>
+
+                        <p>
+
+                           My goal is to grow into a proficient <strong>Software Engineer</strong>and 
+                          <strong>Full-Stack </strong><strong>Web Developer</strong> by developing strong expertise in modern technologies,
+                            software architecture, and engineering best practices. I aspire to build scalable, secure, accessible, 
+                            and maintainable applications that address real-world challenges and deliver meaningful user experiences. 
+                            I am committed to continuous learning, innovation,
+                            and professional growth in the evolving technology industry. 
+
+                        </p>
+
+
+                        <div class="interests-container">
+
+                            <h3>
+                                Core Interests
+                            </h3>
+
+                            <div class="tags">
+
+                                <span class="tag">
+                                    Web Development
+                                </span>
+
+                                <span class="tag">
+                                    Frontend Development
+                                </span>
+
+                                <span class="tag">
+                                    Software Engineering
+                                </span>
+
+                                <span class="tag">
+                                    UI/UX Design
+                                </span>
+
+                                <span class="tag">
+                                    Problem Solving
+                                </span>
+
+                                <span class="tag">
+                                    Learning New Technologies
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="about-cards scroll-reveal">
+
+
+                        <div class="info-card">
+
+                            <i class="fa-solid fa-graduation-cap card-icon"></i>
+
+                            <h4>
+                                Education Summary
+                            </h4>
+
+                            <ul>
+
+                                <li>
+                                    <strong>
+                                        B.Sc. in Software Engineering
+                                    </strong>
+                                    (7th Semester Running)
+                                </li>
+
+                                <li>
+                                    Daffodil International University —
+                                    CGPA: 3.32
+                                </li>
+
+                                <li>
+                                    <strong>HSC:</strong>
+                                    Navy College Chittagong
+                                </li>
+
+                                <li>
+                                    <strong>SSC:</strong>
+                                    Navy School & College, Chittagong
+                                </li>
+
+                            </ul>
+
+                        </div>
+                        <div class="info-card">
+
+                            <i class="fa-solid fa-user-gear card-icon"></i>
+
+                            <h4>
+                                Soft Skills
+                            </h4>
+
+                            <div class="tags">
+
+                                <span class="tag-light">
+                                    Communication
+                                </span>
+
+                                <span class="tag-light">
+                                    Teamwork
+                                </span>
+
+                                <span class="tag-light">
+                                    Problem Solving
+                                </span>
+
+                                <span class="tag-light">
+                                    Time Management
+                                </span>
+
+                                <span class="tag-light">
+                                    Adaptability
+                                </span>
+
+                                <span class="tag-light">
+                                    Quick Learning
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="skills" class="skills section-padding">
+
+            <div class="container">
+
+
+                <div class="section-title">
+
+                    <h2>
+                        My <span>Skills</span>
+                    </h2>
+
+                    <p>
+                        Technologies, tools & software capabilities
+                    </p>
+
+                </div>
+
+                <div class="skills-summary">
+
+                    <div class="summary-card">
+
+                        <i class="fa-solid fa-code"></i>
+
+                        <h3>23+</h3>
+
+                        <p>
+                            Technologies
+                        </p>
+
+                    </div>
+                    <div class="summary-card">
+
+                        <i class="fa-solid fa-layer-group"></i>
+
+                        <h3>7</h3>
+
+                        <p>
+                            Skill Categories
+                        </p>
+
+                    </div>
+
+                    <div class="summary-card">
+
+                        <i class="fa-solid fa-laptop-code"></i>
+
+                        <h3>SWE</h3>
+
+                        <p>
+                            Software Engineering
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="skills-grid">
+
+
+                    <div class="skills-category scroll-reveal">
+
+                        <div class="skill-category-header">
+
+                            <div class="category-icon">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+
+                            <div>
+
+                                <h3>
+                                    Programming Languages
+                                </h3>
+
+                                <p>
+                                    Core programming technologies
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="skill-tags">
+
+                            <span class="skill-tag">
+                                <i class="fa-brands fa-js"></i>
+                                JavaScript
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-solid fa-code"></i>
+                                TypeScript
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-brands fa-python"></i>
+                                Python
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-solid fa-c"></i>
+                                C
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-solid fa-code"></i>
+                                C++
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-brands fa-java"></i>
+                                Java
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="skills-category scroll-reveal">
+
+                        <div class="skill-category-header">
+
+                            <div class="category-icon">
+                                <i class="fa-solid fa-palette"></i>
+                            </div>
+
+                            <div>
+
+                                <h3>
+                                    Frontend Development
+                                </h3>
+
+                                <p>
+                                    Modern web interface technologies
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="skill-tags">
+
+                            <span class="skill-tag">
+                                <i class="fa-brands fa-html5"></i>
+                                HTML5
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-brands fa-css3-alt"></i>
+                                CSS3
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-brands fa-js"></i>
+                                JavaScript
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-solid fa-code"></i>
+                                TypeScript
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-brands fa-react"></i>
+                                React
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-solid fa-wind"></i>
+                                Tailwind CSS
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-solid fa-file-code"></i>
+                                TSX
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="skills-category scroll-reveal">
+
+                        <div class="skill-category-header">
+
+                            <div class="category-icon">
+                                <i class="fa-solid fa-server"></i>
+                            </div>
+
+                            <div>
+
+                                <h3>
+                                    Backend Development
+                                </h3>
+
+                                <p>
+                                    Server-side & application development
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="skill-tags">
+
+                            <span class="skill-tag">
+                                <i class="fa-brands fa-node-js"></i>
+                                Node.js
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-solid fa-server"></i>
+                                Express.js
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-solid fa-desktop"></i>
+                                Electron
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-solid fa-database"></i>
+                                Prisma ORM
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="skills-category scroll-reveal">
+
+                        <div class="skill-category-header">
+
+                            <div class="category-icon">
+                                <i class="fa-solid fa-database"></i>
+                            </div>
+
+                            <div>
+
+                                <h3>
+                                    Database & Data
+                                </h3>
+
+                                <p>
+                                    Database technologies & ORM
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="skill-tags">
+
+                            <span class="skill-tag">
+                                <i class="fa-solid fa-leaf"></i>
+                                MongoDB
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-solid fa-database"></i>
+                                MySQL
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-solid fa-database"></i>
+                                PostgreSQL
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-solid fa-table"></i>
+                                SQL
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-solid fa-diagram-project"></i>
+                                Prisma ORM
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="skills-category scroll-reveal">
+
+                        <div class="skill-category-header">
+
+                            <div class="category-icon">
+                                <i class="fa-solid fa-brain"></i>
+                            </div>
+
+                            <div>
+
+                                <h3>
+                                    AI & Machine Learning
+                                </h3>
+
+                                <p>
+                                    Artificial intelligence technologies
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="skill-tags">
+
+                            <span class="skill-tag">
+                                <i class="fa-brands fa-python"></i>
+                                Python
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-solid fa-brain"></i>
+                                TensorFlow
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="skills-category scroll-reveal">
+
+                        <div class="skill-category-header">
+
+                            <div class="category-icon">
+                                <i class="fa-solid fa-screwdriver-wrench"></i>
+                            </div>
+
+                            <div>
+
+                                <h3>
+                                    Tools & Development Environment
+                                </h3>
+
+                                <p>
+                                    Development & collaboration tools
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="skill-tags">
+
+                            <span class="skill-tag">
+                                <i class="fa-brands fa-git-alt"></i>
+                                Git
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-brands fa-github"></i>
+                                GitHub
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-solid fa-code"></i>
+                                VS Code
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-brands fa-java"></i>
+                                IntelliJ IDEA
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="skills-category scroll-reveal">
+
+                        <div class="skill-category-header">
+
+                            <div class="category-icon">
+                                <i class="fa-solid fa-terminal"></i>
+                            </div>
+
+                            <div>
+
+                                <h3>
+                                    Operating Systems
+                                </h3>
+
+                                <p>
+                                    Development environments
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="skill-tags">
+
+                            <span class="skill-tag">
+                                <i class="fa-brands fa-linux"></i>
+                                Linux
+                            </span>
+
+                            <span class="skill-tag">
+                                <i class="fa-brands fa-ubuntu"></i>
+                                Ubuntu
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+        
+
+        <section id="projects" class="projects section-padding">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <h2>
+                        Featured <span>Project</span>
+                    </h2>
+
+                    <p>
+                        Demonstrating web development capability
+                    </p>
+
+                </div>
+
+
+                <div class="projects-grid" id="projects-grid">
+<article class="project-card " ><div class="project-img-container"><img src="./image/nutrition.png" alt="Personalized Nutrition Planner" class="project-img" loading="lazy"></div><div class="project-details"><h3>Personalized Nutrition Planner</h3><p>A responsive nutrition planning application.</p><div class="tech-stack"><span>Web Project</span></div><div class="project-links"><a href="https://nawsintabassum.github.io/Personalized-Nutrition-Planner/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a></div></div></article>
+<article class="project-card " ><div class="project-img-container"><img src="./image/campusconnect.png" alt="CampusConnect project screenshot" class="project-img" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="project-placeholder" hidden><i class="fa-solid fa-code"></i><span>CampusConnect</span></div></div><div class="project-details"><h3>CampusConnect</h3><p>A campus-focused web project connecting students and campus resources.</p><div class="tech-stack"><span>Web Project</span></div><div class="project-links"><a href="https://nawsintabassum.github.io/CampusConnect/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a><a href="https://github.com/nawsintabassum/CampusConnect" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> Repository</a></div></div></article>
+<article class="project-card " ><div class="project-img-container"><img src="./image/al-quran.png" alt="Al-Quran project screenshot" class="project-img" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="project-placeholder" hidden><i class="fa-solid fa-code"></i><span>Al-Quran</span></div></div><div class="project-details"><h3>Al-Quran</h3><p>A web-based Al-Quran reading experience.</p><div class="tech-stack"><span>Web Project</span></div><div class="project-links"><a href="https://nawsintabassum.github.io/Al-Quran/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a><a href="https://github.com/nawsintabassum/Al-Quran" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> Repository</a></div></div></article>
+<article class="project-card extra-project" hidden><div class="project-img-container"><img src="./image/unisphere.png" alt="UniSphere project screenshot" class="project-img" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="project-placeholder" hidden><i class="fa-solid fa-code"></i><span>UniSphere</span></div></div><div class="project-details"><h3>UniSphere</h3><p>A university-themed web project.</p><div class="tech-stack"><span>Web Project</span></div><div class="project-links"><a href="https://nawsintabassum.github.io/UniSphere/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a><a href="https://github.com/nawsintabassum/UniSphere" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> Repository</a></div></div></article>
+<article class="project-card extra-project" hidden><div class="project-img-container"><img src="./image/atmospherex.png" alt="AtmosphereX project screenshot" class="project-img" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="project-placeholder" hidden><i class="fa-solid fa-code"></i><span>AtmosphereX</span></div></div><div class="project-details"><h3>AtmosphereX</h3><p>Explore the AtmosphereX project source code.</p><div class="tech-stack"><span>Web Project</span></div><div class="project-links"><a href="https://github.com/nawsintabassum/AtmosphereX" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> Repository</a></div></div></article>
+<article class="project-card extra-project" hidden><div class="project-img-container"><img src="./image/focus-ambient-workspace.png" alt="Focus Ambient Workspace project screenshot" class="project-img" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="project-placeholder" hidden><i class="fa-solid fa-code"></i><span>Focus Ambient Workspace</span></div></div><div class="project-details"><h3>Focus Ambient Workspace</h3><p>A focus-oriented ambient workspace project.</p><div class="tech-stack"><span>Web Project</span></div><div class="project-links"><a href="https://github.com/nawsintabassum/Focus-Ambient-Workspace" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> Repository</a></div></div></article>
+
+<article class="project-card extra-project" hidden><div class="project-img-container"><img src="./image/testpilot-ai.png" alt="TestPilot-AI project screenshot" class="project-img" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="project-placeholder" hidden><i class="fa-solid fa-code"></i><span>TestPilot-AI</span></div></div><div class="project-details"><h3>TestPilot-AI</h3><p>AI-powered software testing project.</p><div class="tech-stack"><span>Web Project</span></div><div class="project-links"><a href="https://nawsintabassum.github.io/TestPilot-AI/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a> <a href="https://github.com/nawsintabassum/TestPilot-AI" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> Repository</a></div></div></article>
+<article class="project-card extra-project" hidden><div class="project-img-container"><img src="./image/timecapsule.png" alt="TimeCapsule project screenshot" class="project-img" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="project-placeholder" hidden><i class="fa-solid fa-code"></i><span>TimeCapsule</span></div></div><div class="project-details"><h3>TimeCapsule</h3><p>A digital time capsule for preserving memories.</p><div class="tech-stack"><span>Web Project</span></div><div class="project-links"><a href="https://nawsintabassum.github.io/TimeCapsule/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a> <a href="https://github.com/nawsintabassum/TimeCapsule" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> Repository</a></div></div></article>
+<article class="project-card extra-project" hidden><div class="project-img-container"><img src="./image/mindmap-universe.png" alt="MindMap-Universe project screenshot" class="project-img" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="project-placeholder" hidden><i class="fa-solid fa-code"></i><span>MindMap-Universe</span></div></div><div class="project-details"><h3>MindMap-Universe</h3><p>An interactive tool for organizing ideas and mind maps.</p><div class="tech-stack"><span>Web Project</span></div><div class="project-links"><a href="https://nawsintabassum.github.io/MindMap-Universe/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a> <a href="https://github.com/nawsintabassum/MindMap-Universe" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fa-brands fa-github"></i> Repository</a></div></div></article>
+                </div>
+                <div class="see-more-wrap"><button id="see-more-projects" class="btn btn-primary" type="button" aria-expanded="false">See More <i class="fa-solid fa-chevron-down"></i></button></div>
+            </div>
+
+        </section>
+
+        <section id="certificates" class="certificates section-padding">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <h2>
+                        Certificates & <span>Training</span>
+                    </h2>
+
+                    <p>
+                        Continuous learning and achievements
+                    </p>
+
+                </div>
+
+
+                <div class="certificates-grid">
+
+                    <div class="certificate-card scroll-reveal">
+
+                        <div class="cert-img-container">
+
+                            <img
+                                src="./image/html certificate.png"
+                                alt="HTML Certificate"
+                                onerror="this.onerror=null; this.src='html certificate.png';">
+
+                        </div>
+
+
+                        <div class="cert-content">
+
+                            <h4>
+                                Responsive Web Design & Development
+                            </h4>
+
+                            <p class="issuer">
+
+                                <i class="fa-solid fa-award"></i>
+
+                                Online Learning Platform
+
+                            </p>
+
+                            <p class="date">
+
+                                <i class="fa-regular fa-calendar"></i>
+
+                                Completion Date: 2025
+
+                            </p>
+
+
+                            <a
+                                href="./image/html certificate.png"
+                                target="_blank"
+                                class="btn">
+
+                                View Certificate
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="certificate-card scroll-reveal">
+
+                        <div class="cert-img-container">
+
+                            <img
+                                src="./image/cyber certificate.png"
+                                alt="Cyber Security Certificate"
+                                onerror="this.onerror=null; this.src='cyber certificate.png';">
+
+                        </div>
+
+
+                        <div class="cert-content">
+
+                            <h4>
+                                Cyber Security
+                            </h4>
+
+                            <p class="issuer">
+
+                                <i class="fa-solid fa-award"></i>
+
+                                Professional Training Academy
+
+                            </p>
+
+                            <p class="date">
+
+                                <i class="fa-regular fa-calendar"></i>
+
+                                Completion Date: 2025
+
+                            </p>
+
+
+                            <a
+                                href="./image/cyber certificate.png"
+                                target="_blank"
+                                class="btn">
+
+                                View Certificate
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="certificate-card scroll-reveal">
+
+                        <div class="cert-img-container">
+
+                            <img
+                                src="./image/ai certificate.png"
+                                alt="Generative AI Certificate"
+                                onerror="this.onerror=null; this.src='ai certificate.png';">
+
+                        </div>
+
+
+                        <div class="cert-content">
+
+                            <h4>
+                                Generative AI
+                            </h4>
+
+                            <p class="issuer">
+
+                                <i class="fa-solid fa-award"></i>
+
+                                Developer Workshop
+
+                            </p>
+
+                            <p class="date">
+
+                                <i class="fa-regular fa-calendar"></i>
+
+                                Completion Date: 2026
+
+                            </p>
+
+
+                            <a
+                                href="./image/ai certificate.png"
+                                target="_blank"
+                                class="btn">
+
+                                View Certificate
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="education" class="education section-padding">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <h2>
+                        Education <span>Timeline</span>
+                    </h2>
+
+                    <p>
+                        My academic history
+                    </p>
+
+                </div>
+
+
+                <div class="timeline">
+
+                    <div class="timeline-item left scroll-reveal">
+
+                        <div class="timeline-dot"></div>
+
+
+                        <div class="timeline-content">
+
+                            <span class="timeline-date">
+                                Present — 6th Semester Running
+                            </span>
+
+                            <h3>
+                                B.Sc. in Software Engineering
+                            </h3>
+
+                            <h4>
+                                Daffodil International University
+                            </h4>
+
+                            <p class="cgpa">
+
+                                Current CGPA:
+                                <strong>3.32</strong>
+
+                            </p>
+
+                            <p>
+
+                                Developing core expertise in data structures,
+                                algorithms, object-oriented programming,
+                                software architecture, databases,
+                                and web engineering.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="timeline-item right scroll-reveal">
+
+                        <div class="timeline-dot"></div>
+
+
+                        <div class="timeline-content">
+
+                            <span class="timeline-date">
+                                Completed
+                            </span>
+
+                            <h3>
+                                Higher Secondary Certificate (HSC)
+                            </h3>
+
+                            <h4>
+                                Navy College Chittagong
+                            </h4>
+
+                            <p>
+
+                                Focused on Science group, developing
+                                analytical problem-solving skills,
+                                mathematics foundation, and ICT knowledge.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="timeline-item left scroll-reveal">
+
+                        <div class="timeline-dot"></div>
+
+
+                        <div class="timeline-content">
+
+                            <span class="timeline-date">
+                                Completed
+                            </span>
+
+                            <h3>
+                                Secondary School Certificate (SSC)
+                            </h3>
+
+                            <h4>
+                                Navy School & College, Chittagong
+                            </h4>
+
+                            <p>
+
+                                Built fundamental skills in Science,
+                                Mathematics, and ICT.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="contact" class="contact section-padding">
+
+            <div class="container">
+
+                <div class="section-title">
+
+                    <h2>
+                        Get In <span>Touch</span>
+                    </h2>
+
+                    <p>
+                        Feel free to contact me for opportunities or inquiries
+                    </p>
+
+                </div>
+
+
+                <div class="contact-grid">
+
+                    <div class="contact-info scroll-reveal">
+
+                        <h3>
+                            Contact Information
+                        </h3>
+
+                        <p>
+
+                            I am open to internship opportunities,
+                            collaborative web development projects,
+                            and technical discussions.
+
+                        </p>
+
+
+                        <div class="info-item">
+
+                            <i class="fa-solid fa-envelope"></i>
+
+                            <div>
+
+                                <h5>
+                                    Email
+                                </h5>
+
+                                <a href="mailto:nawsin2006@gmail.com">
+                                    nawsin2006@gmail.com
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="info-item">
+
+                            <i class="fa-solid fa-phone"></i>
+
+                            <div>
+
+                                <h5>
+                                    Phone
+                                </h5>
+
+                                <a href="tel:01787834053">
+                                    01787834053
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="info-item">
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            <div>
+
+                                <h5>
+                                    Location
+                                </h5>
+
+                                <p>
+                                    Ashulia, Dhaka, Bangladesh
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="info-item">
+
+                            <i class="fa-brands fa-linkedin-in"></i>
+
+                            <div>
+
+                                <h5>
+                                    LinkedIn
+                                </h5>
+
+                                <a
+                                    href="https://www.linkedin.com/in/nawsin-tabassum"
+                                    target="_blank">
+
+                                    linkedin.com/in/nawsin-tabassum
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="info-item">
+
+                            <i class="fa-brands fa-github"></i>
+
+                            <div>
+
+                                <h5>
+                                    GitHub
+                                </h5>
+
+                                <a
+                                    href="https://github.com/nawsintabassum"
+                                    target="_blank">
+
+                                    github.com/nawsintabassum
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+<div class="contact-social-buttons" aria-label="Social media links"><a href="https://www.facebook.com/share/14wmYEmjDJ2/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i> Facebook</a><a href="https://www.instagram.com/tabassum.nawsin/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> Instagram</a><a href="https://wa.me/8801787834053" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></div>
+                    </div>
+
+                    <div class="contact-form-wrapper scroll-reveal">
+
+                        <form
+                            id="contact-form"
+                            novalidate>
+
+
+                            <div class="form-group">
+
+                                <label for="name">
+                                    Full Name
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="name"
+                                    name="name"
+                                    placeholder="Your Name"
+                                    required>
+
+                                <span
+                                    class="error-msg"
+                                    id="name-error">
+                                </span>
+
+                            </div>
+
+
+
+                            <div class="form-group">
+
+                                <label for="email">
+                                    Email Address
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="Your Email"
+                                    required>
+
+                                <span
+                                    class="error-msg"
+                                    id="email-error">
+                                </span>
+
+                            </div>
+
+
+
+                            <div class="form-group">
+
+                                <label for="subject">
+                                    Subject
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="subject"
+                                    name="subject"
+                                    placeholder="Subject"
+                                    required>
+
+                                <span
+                                    class="error-msg"
+                                    id="subject-error">
+                                </span>
+
+                            </div>
+
+
+
+                            <div class="form-group">
+
+                                <label for="message">
+                                    Message
+                                </label>
+
+                                <textarea
+                                    id="message"
+                                    name="message"
+                                    rows="5"
+                                    placeholder="Write your message here..."
+                                    required></textarea>
+
+                                <span
+                                    class="error-msg"
+                                    id="message-error">
+                                </span>
+
+                            </div>
+
+
+
+                            <button
+                                type="submit"
+                                class="btn btn-primary btn-full">
+
+                                <i class="fa-solid fa-paper-plane"></i>
+
+                                Send Message
+
+                            </button>
+
+
+                            <div
+                                id="form-status"
+                                class="form-status">
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+
+            <div class="footer-info">
+
+                <h3>
+                    Nawsin Tabassum
+                </h3>
+
+                <p>
+                    Software Engineering Student | Web Developer
+                </p>
+
+            </div>
+
+
+            <div class="footer-socials">
+
+                <a
+                    href="https://www.linkedin.com/in/nawsin-tabassum"
+                    target="_blank"
+                    aria-label="LinkedIn">
+
+                    <i class="fa-brands fa-linkedin-in"></i>
+
+                </a>
+
+
+                <a
+                    href="https://github.com/nawsintabassum"
+                    target="_blank"
+                    aria-label="GitHub">
+
+                    <i class="fa-brands fa-github"></i>
+
+                </a>
+
+
+                <a
+                    href="mailto:nawsin2006@gmail.com"
+                    aria-label="Email">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                </a>
+
+<a href="https://www.facebook.com/share/14wmYEmjDJ2/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a><a href="https://www.instagram.com/tabassum.nawsin/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="https://wa.me/8801787834053" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+
+                    &copy;
+
+                    <span id="current-year"></span>
+
+                    Nawsin Tabassum.
+                    All Rights Reserved.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <a class="quick-whatsapp" href="https://wa.me/8801787834053" target="_blank" rel="noopener noreferrer" aria-label="Quick Contact on WhatsApp"><i class="fa-brands fa-whatsapp"></i><span>Quick Contact</span></a>
+
+    <button
+        id="back-to-top"
+        aria-label="Back to Top">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

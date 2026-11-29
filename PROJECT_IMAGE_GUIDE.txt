@@ -1,0 +1,10 @@
+Add PNG screenshots in the image folder using these exact names:
+campusconnect.png
+al-quran.png
+unisphere.png
+atmospherex.png
+focus-ambient-workspace.png
+testpilot-ai.png
+timecapsule.png
+mindmap-universe.png
+Refresh browser with Ctrl+Shift+R. If missing, placeholder icon is displayed.
